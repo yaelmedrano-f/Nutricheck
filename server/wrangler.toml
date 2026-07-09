@@ -1,0 +1,11 @@
+name = "nutricheck-chat"
+main = "worker.js"
+compatibility_date = "2024-01-01"
+
+# Cambia esto por la URL real de tu sitio (GitHub Pages) para restringir
+# quién puede llamar a tu Worker. Ejemplo: "https://tuusuario.github.io"
+[vars]
+ALLOWED_ORIGIN = "*"
+
+# La API key NO va aquí. Se configura como secreto con:
+#   wrangler secret put OPENROUTER_API_KEY
